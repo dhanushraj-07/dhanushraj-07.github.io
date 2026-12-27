@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>S Dhanush Raj, Junior 3D Artist</title>
+<meta name="claude:search" content="The portfolio of S Dhanush Raj, a junior Blender 3D artist interested in games and VFX. Visitors view renders and a modelling video, read skills and training, and get in touch. Black background with blue buttons.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;box-sizing:border-box;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#000;color:#f7f5ff;font:17px/1.6 "Bricolage Grotesque",system-ui,sans-serif}
+header,main,footer{max-width:1100px;margin:auto;padding:20px}
+header,nav,.row{display:flex;flex-wrap:wrap;gap:16px}
+header{justify-content:space-between}
+a{color:inherit}
+nav a{text-decoration:none}
+a:hover{color:#7cc0ff}
+h1{font-size:clamp(2.6rem,8vw,5.2rem);line-height:1;margin:40px 0 12px;letter-spacing:-.02em}
+h2{font-size:2.2rem;margin:80px 0 20px}
+h3{margin:0;font-size:1.2rem}
+p{margin:6px 0 16px;max-width:62ch;color:#bbb7cc}
+.btn{display:inline-block;padding:11px 24px;border-radius:99px;background:#4da3ff;color:#000;font-weight:700;text-decoration:none}
+.btn.alt{background:none;color:#f7f5ff;border:2px solid #f7f5ff}
+.btn:hover{color:#000;background:#ffeaa6}
+figure{margin:0;border-radius:18px;overflow:hidden;background:#121216}
+img,video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+figcaption{padding:14px 18px}
+figcaption p{margin:2px 0 0}
+.big{margin-bottom:24px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media(max-width:600px){.grid{gap:10px}.grid figcaption{padding:10px}.grid h3{font-size:.95rem}.grid figcaption p{font-size:.8rem;line-height:1.4}}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px}
+.skills div{border-top:3px solid #4da3ff;padding-top:12px}
+footer{margin-top:60px;color:#bbb7cc}
+figure{transition:transform .35s,box-shadow .35s}
+figure img{transition:transform .6s}
+figure:hover{transform:translateY(-6px);box-shadow:0 0 28px #4da3ff99}
+figure:hover img{transform:scale(1.1)}
+figure a:has(img){display:block;overflow:hidden}
+@media(prefers-reduced-motion:reduce){figure,figure img{transition:none}figure:hover,figure:hover img{transform:none}}
+body::before,body::after{content:"";position:fixed;z-index:-1;pointer-events:none}
+body::before{inset:-60px;background-image:linear-gradient(#4da3ff14 1px,transparent 1px),linear-gradient(90deg,#4da3ff14 1px,transparent 1px);background-size:60px 60px;animation:grid 6s linear infinite}
+body::after{width:70vmax;height:70vmax;top:-20vmax;left:-20vmax;background:radial-gradient(circle,#4da3ff40,transparent 65%);animation:glow 16s ease-in-out infinite alternate}
+@keyframes grid{to{transform:translate(60px,60px)}}
+@keyframes glow{to{transform:translate(60vw,50vh)}}
+@media(prefers-reduced-motion:reduce){body::before,body::after{animation:none}}
+@keyframes twinkle{from{opacity:.05}to{opacity:.35}}
+</style>
+</head>
+<body>
+<header><strong>S Dhanush Raj</strong><nav><a href="#work">Work</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav></header>
+<main>
+<h1>Junior 3D artist for games and VFX</h1>
+<p>I’m Dhanush, a fresher working in Blender on interiors, environments and props. I’m looking for my first studio role or internship.</p>
+<div class="row"><a class="btn" href="#work">See my work</a><a class="btn alt" href="#contact">Contact me</a></div>
+
+<div id="view" aria-label="Rotatable 3D model" style="height:380px;margin:32px auto 0;max-width:700px;cursor:grab;touch-action:pan-y"></div>
+<h2 id="work">My learning projects</h2>
+<figure class="big"><a href="m/room.jpg" target="_blank"><img src="m/room.jpg" alt="Blue bedroom with a wooden bed, shelves and guitar"></a><figcaption><h3>3D room interior</h3><p>A bedroom with a wooden bed, shelves and lamp light. <a href="https://drive.google.com/drive/folders/1I0FMVBgQVeAJgzrUwbImhmLtFilTG5w4" target="_blank" rel="noopener">View the project on Drive</a></p></figcaption></figure>
+<div class="grid">
+<figure><a href="m/street.jpg" target="_blank"><img src="m/street.jpg" alt="Road lined with autumn trees and towers" loading="lazy"></a><figcaption><h3>Autumn street</h3><p>Tall towers and rows of orange trees along a road.</p></figcaption></figure>
+<figure><a href="m/college.jpg" target="_blank"><img src="m/college.jpg" alt="College entrance with red roof and fountain" loading="lazy"></a><figcaption><h3>College entrance</h3><p>TJS Engineering College front, with lawn and fountain.</p></figcaption></figure>
+<figure><a href="m/sword.jpg" target="_blank"><img src="m/sword.jpg" alt="Sword model in the Blender viewport" loading="lazy"></a><figcaption><h3>Sword prop</h3><p>A textured sword, shown in the Blender viewport.</p></figcaption></figure>
+<figure><video src="m/city.mp4" poster="m/city.jpg" controls muted playsinline preload="metadata"></video><figcaption><h3>City blockout</h3><p>A screen recording of buildings and roads in Blender.</p></figcaption></figure>
+</div>
+<h2 id="skills">Skills</h2>
+<div class="skills">
+<div><h3>Modelling</h3><p>Hard-surface and environment modelling, sculpting, clean topology.</p></div>
+<div><h3>Surfacing and lighting</h3><p>UV unwrapping, texturing, lighting and rendering.</p></div>
+<div><h3>Game assets</h3><p>Low-poly assets prepared for Unity and Unreal.</p></div>
+</div>
+<h2>Training</h2>
+<p>Blender course on creating 3D game assets. <a href="https://drive.google.com/file/d/1svF_7mkEiJkMJwfcKcuuzNkrsIUfyVCw/view" target="_blank" rel="noopener">View certificate</a></p>
+<h2 id="contact">Hire me</h2>
+<p>Open to junior 3D, game art and VFX roles, including internships.</p>
+<div class="row"><a class="btn" href="mailto:sdhanushraj111@gmail.com">Email me</a><a class="btn alt" href="https://www.linkedin.com/in/dhanush-raj-31a08525a" target="_blank" rel="noopener">LinkedIn</a></div>
+<p style="margin-top:14px;overflow-wrap:anywhere">sdhanushraj111@gmail.com</p>
+</main>
+<footer>© S Dhanush Raj</footer>
+<script>
+document.querySelectorAll('video').forEach(function(v){v.addEventListener('pointerenter',function(e){if(e.pointerType==='mouse'){var p=v.play();if(p)p.catch(function(){})}});v.addEventListener('pointerleave',function(e){if(e.pointerType==='mouse')v.pause()})});
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+(function(){var el=document.getElementById('view');try{
+var r=new THREE.WebGLRenderer({antialias:true,alpha:true});r.setPixelRatio(Math.min(devicePixelRatio,2));el.appendChild(r.domElement);
+var s=new THREE.Scene(),c=new THREE.PerspectiveCamera(40,1,.1,100);c.position.z=6;
+var m=new THREE.Mesh(new THREE.TorusKnotGeometry(1.1,.38,128,24),new THREE.MeshStandardMaterial({color:0x4da3ff,metalness:.3,roughness:.3}));s.add(m);
+s.add(new THREE.HemisphereLight(0xffffff,0x112244,.9));var d=new THREE.DirectionalLight(0xffffff,1);d.position.set(3,4,5);s.add(d);
+function size(){r.setSize(el.clientWidth,el.clientHeight);c.aspect=el.clientWidth/el.clientHeight;c.updateProjectionMatrix()}size();addEventListener('resize',size);
+var x=null,y=0,spin=matchMedia('(prefers-reduced-motion: reduce)').matches?0:.006;
+el.onpointerdown=function(e){x=e.clientX;y=e.clientY;el.setPointerCapture(e.pointerId)};
+el.onpointermove=function(e){if(x===null)return;m.rotation.y+=(e.clientX-x)*.01;m.rotation.x+=(e.clientY-y)*.01;x=e.clientX;y=e.clientY};
+el.onpointerup=el.onpointercancel=function(){x=null};
+(function loop(){requestAnimationFrame(loop);if(x===null)m.rotation.y+=spin;r.render(s,c)})();
+}catch(e){el.style.display='none'}})();
+</script>
+<script>
+(function(){
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+var props=[];for(var n=0;n<110;n++){var d=document.createElement('div'),size=4+Math.random()*(n%9?6:12);d.setAttribute('aria-hidden','true');d.style.cssText='position:fixed;z-index:-1;pointer-events:none;transition:transform .5s ease-out;left:'+Math.random()*98+'%;top:'+Math.random()*96+'%;width:'+size+'px';d.innerHTML='<svg viewBox="0 0 24 24" fill="'+(n%4?'#fff':'#4da3ff')+'" style="display:block;animation:twinkle '+(2+Math.random()*3)+'s ease-in-out infinite alternate"><path d="M12 0l3 9 9 3-9 3-3 9-3-9-9-3 9-3z"/></svg>';document.body.appendChild(d);props.push(d)}
+addEventListener('pointermove',function(e){var x=e.clientX/innerWidth-.5,y=e.clientY/innerHeight-.5;props.forEach(function(d,i){var k=(i%3+1)*45*(i%2?1:-1);d.style.transform='translate('+x*k+'px,'+y*k+'px) rotate('+x*k+'deg)'})});
+})();
+</script>
+</body>
+</html>
